@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container-consulta{
+    width: 100%;
+    height: 100vh;
+    background-color: #F2F4F6;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.menu-consulta{
+    width: 20%;
+    height: 100%;
+    background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-right: 1px solid lightgray;
+}
+
+.consulta-logo-text-menu{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.logo-consulta-menu{
+    width: 40px;
+    height: 25px;
+
+}
+
+.text-logo-menu{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.content-menu-opciones{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.div-menu-opciones{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+    
+}
+
+.icon-menu{
+    font-size: 20px;
+}
+
+.div-menu-opciones h4{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.consulta-chat{
+    width: 80%;
+    height: 100%;
+    background-color: #FFF;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.header-consulta{
+    width: 100%;
+    height: 10%;
+    background-color: #FFF;
+    border-bottom: 1px solid #e5e5e5;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    align-items: center;
+    
+
+}
+
+.text-header-consulta{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 10px;
+}
+
+.youtube-logo-header{
+    width: 40px;
+    height: 20px;
+    margin-right: 10px;
+
+
+}
+
+.content-input-chat{
+    width: 100%;
+    height: 10%;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-input-consulta{
+    width: 60%;
+    height: 30px;
+    background-color: #FFF;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    border: 2px solid lightgray;
+
+}
+
+.input-consulta{
+    font-size: 17px;
+    width: 90%;
+    border: none;
+    outline: none;
+    padding-left: 10px;
+}
+
+.button-consulta{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #FF0000;
+    margin-top: -5px;
+    cursor: pointer;
+}
+
+.icon-button{
+    color:#FFF;
+    font-size: 18px;
+}
+
+.content-consultas{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-y: auto;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.div-peticion{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.peticion{
+  width: auto;
+  padding: 10px;
+  background-color: #DC2626;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  border-radius: 20px;
+  margin-left: 20px;
+
+}
+
+.respuesta-content{
+    max-width: 100%;
+    width: auto;
+    padding: 10px;
+    background-color: #FFF;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.respuesta-mensaje{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 15px;
+    width: 0;
+    animation: escribir 3s steps(40, end) forwards;
+}
+ @keyframes escribir {
+    from{
+        width: 0
+    }
+    to{
+        width: 100%
+    }
+ }
+
+ .div-content-datos-respuestas{
+    width: 100%;
+    display:flex;
+    flex-direction:row;
+    border-radius: 15px;
+    background-color: #FFF;
+    gap: 20px;
+
+
+ }
+ .iv-content-img-respuesta{
+    width: 20%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .img-respuesta{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+ }
+
+ .div-datos-content-generales{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+ }
+
+ .respuesta-tipo-video{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
+
+ .content-video-respuesta{
+    width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    height: auto;
+    
+
+ }
+
+ .content-img-respuesta{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+ }
+
+ .content-img-respuesta img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+ }
+
+ .content-video-datos{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+ }
+
+ .img-canal-respuesta{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+ }
+
+ .div-video-data{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+ }
+
+ .video_titulo{
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+
+
+
+

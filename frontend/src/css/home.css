@@ -1,0 +1,16 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+.container-videos-home{
+    width: 100%;
+    height: auto;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    background-color: #F2F4F6;
+    justify-content: center;
+}
