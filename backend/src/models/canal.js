@@ -26,4 +26,18 @@ const searchCanal = async(nombre)=>{
     }
 }
 
-export default {crearCanal, searchCanal}
+const searchCanalWithLink = async(nombre)=>{
+    try{
+        const terminoQuery = `%${nombre}%`
+        const query = `SELECT canal_id, canal_nombre, canal_imagen, canal_link FROM youtube_canales WHERE canal_nombre ILIKE $1`
+        const result = await db.query(query, [terminoQuery])
+        return result.rows
+
+
+
+    }catch(error){
+        return `Hubo un error al traer el canal con el link ${error}`
+    }
+}
+
+export default {crearCanal, searchCanal, searchCanalWithLink}

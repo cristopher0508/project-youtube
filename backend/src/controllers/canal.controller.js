@@ -25,3 +25,14 @@ export const searchCanal = async(req, res)=>{
     }
 }
 
+export const searchCanalWithLink = async(req, res)=>{
+    try{
+        const {author} = req.query
+        const canal = await Canal.searchCanalWithLink(author)
+        return res.json(canal)
+
+    }catch(error){
+        return res.json({message: `Error al traer el canal con link: ${error}`})
+    }
+}
+
